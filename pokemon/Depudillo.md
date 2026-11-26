@@ -92,7 +92,7 @@ Troublemaker natures (Desperillo)<br>
 ## Behaviour
 
 ### Pokédex Entry
-Pokédex No. 1039<br>
+Pokédex No. 1037<br>
 "Sometimes Depudillo are mistaken for hats. Their personality tends to shape their future."
 
 ### Drops

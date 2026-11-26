@@ -118,7 +118,7 @@ flowchart LR
 ## Behaviour
 
 ### Pokédex Entry
-Pokédex No. 1041<br>
+Pokédex No. 1038<br>
 "Desperillo have been found to bully smaller pokemon for fun. They are very aggressive towards Alguacillo, especially if their territory overlaps."
 
 ### Drops

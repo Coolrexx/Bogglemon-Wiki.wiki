@@ -120,7 +120,7 @@ flowchart LR
 ## Behaviour
 
 ### Pokédex Entry
-Pokédex No. 1040<br>
+Pokédex No. 1039<br>
 "Alguacillo tend to protect pokemon within their territory. They are very aggressive towards Desperillo, especially if their territory overlaps."
 
 ### Drops
